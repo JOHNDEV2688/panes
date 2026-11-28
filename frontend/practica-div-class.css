@@ -2,24 +2,25 @@ body {
     background-color: whitesmoke;
 }
 
-.productos article {
+.productos  article{
     border: 2px solid black;
-    padding: 20px;
     border-radius: 15px;
+    padding: 20px;
     margin: 15px;
     width: 250px;
-    box-sizing: content-box;
     background-color: lightyellow;
+    box-sizing: border-box;
 }
 
 .productos img{
+
     width: 80%;
     max-width: 100%;
+
 }
 
 .productos figure{
-    text-align: center;
-
+   text-align: center;
 }
 
 .productos h3{
@@ -32,24 +33,25 @@ body {
     text-align: center;
     font-size: 16px;
     color: darkslategray;
+
 }
 
 .productos article.destacado{
     background-color: chocolate;
     border: 5px dotted blue;
+
 }
 
 .productos article.destacado p{
-    color:black ;
+    color: white;
 }
 
-.productos{
+.productos {
     display: flex;
     flex-direction: row;
-    justify-content:end;
-    align-items:end;
-}
-
-.productos{
+    justify-content: center;
+    align-items: center;
     gap: 20px 40px;
 }
+
+
